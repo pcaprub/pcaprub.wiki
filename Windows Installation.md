@@ -10,19 +10,22 @@ Build ENV
 
 Created dir c:\dev\utils\
 
-dropped in 32bit console2 app 
+dropped in 32bit [[console2|http://www.hanselman.com/blog/Console2ABetterWindowsCommandPrompt.aspx]] 
 
 ### Step 2:
 
 Downloaded 32bit Ruby 2.0.0-p481 from Ruby installer.org
+
 http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p481.exe?direct
 
 	DoubleClicked Installer
 	Options:
 	Install local
 	C:\Ruby200
-	Add Ruby to Path (check)
-	Associate .rb and .rbw with Ruby (check)
+
+Add Ruby to Path (**check**)
+
+Associate .rb and .rbw with Ruby (**check**)
 
 ### Step 3:
 
@@ -58,8 +61,7 @@ Inspect installed Gems
 
 Download WinPcap
 
-Version 4.1.3 Installer for Windows
-Driver +DLLs
+Version 4.1.3 Installer for Windows & Driver +DLLs
 
 	Supported platforms:
 	Windows NT4/2000
@@ -68,11 +70,13 @@ Driver +DLLs
 
 http://www.winpcap.org/install/bin/WinPcap_4_1_3.exe
 
-Start the driver at boottime (checked)
+Run the Installer
+
+Start the driver at boottime (**checked**)
 
 ### Step 6:
 
-Note:  you must have build tools installed
+**Note:  you must have build tools installed**
 
 	>>> ERROR:  Error installing pcaprub:
 	>>>        The 'pcaprub' native gem requires installed build tools.
