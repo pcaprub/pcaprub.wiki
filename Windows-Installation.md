@@ -150,6 +150,16 @@ Install the Gem
 	Installing ri documentation for pcaprub-0.12.0
 	1 gem installed
 
+Note: If you place `WpdPack` somewhere else you need to modify the compile flags.
+
+	C:\dev\kit>gem install pcaprub --no-ri --no-rdoc -- --with-pcap-dir="c:/dev/src/WpdPack"
+	Fetching: pcaprub-0.12.0.gem (100%)
+	Temporarily enhancing PATH to include DevKit...
+	Building native extensions with: '--with-pcap-dir=c:/dev/src/WpdPack'
+	This could take a while...
+	Successfully installed pcaprub-0.12.0
+	1 gem installed
+
 ### Step 11:
 
 Profit **$$**.
