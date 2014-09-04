@@ -1,15 +1,18 @@
-Windows 7 Enterprise
-Intel i7 
-3.03 GB RAM
-32-bit OS
+Build ENV
+-----------
+* Windows 7 Enterprise
+* Intel i7 
+* 3.03 GB RAM
+* 32-bit OS
 
 
-Step 1:
+### Step 1:
 
 Created dir c:\dev\utils\
+
 dropped in 32bit console2 app 
 
-Step 2:
+### Step 2:
 
 Downloaded 32bit Ruby 2.0.0-p481 from Ruby installer.org
 http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p481.exe?direct
@@ -21,7 +24,7 @@ http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p481.exe?direct
 	Add Ruby to Path (check)
 	Associate .rb and .rbw with Ruby (check)
 
-Step 3:
+### Step 3:
 
 Open Console, ensure ruby runs.
 
@@ -34,7 +37,7 @@ Ensure Ruby is the version you wanted
 	C:\dev\utils>ruby --version
 	ruby 2.0.0p481 (2014-05-08) [i386-mingw32]
 
-Step 4:
+### Step 4:
 
 Inspect installed Gems
 
@@ -51,7 +54,7 @@ Inspect installed Gems
 	rdoc (4.0.0)
 	test-unit (2.0.0.0)
 
-Step 5: 
+### Step 5: 
 
 Download WinPcap
 
@@ -67,7 +70,7 @@ http://www.winpcap.org/install/bin/WinPcap_4_1_3.exe
 
 Start the driver at boottime (checked)
 
-Step 6:
+### Step 6:
 
 Note:  you must have build tools installed
 
@@ -82,7 +85,7 @@ Run file && Extract to:
 
 	c:\dev\kit\
 
-Step 7:
+### Step 7:
 
 Open a console windows && Initialize the DevKit
 
@@ -93,7 +96,7 @@ Open a console windows && Initialize the DevKit
 	'config.yml' file to ensure it contains the root directories to all
 	of the installed Rubies you want enhanced by the DevKit.
 
-Step 8: 
+### Step 8: 
 
 Open a console windows && Validate the DevKit Ruby binding, and Modify Rubies via dk.rb install 
 
@@ -111,7 +114,7 @@ Run the Modification installer
 	[INFO] Updating convenience notice gem override for 'C:/Ruby200'
 	[INFO] Installing 'C:/Ruby200/lib/ruby/site_ruby/devkit.rb'
 
-Step 9: 
+### Step 9: 
 
 Get the WinPcap Developer's Pack
 (http://www.winpcap.org/devel.htm)
@@ -130,7 +133,7 @@ Run file && Extract to:
 
 	c:\WpdPack\
 
-Step 10:
+### Step 10:
 
 Install the Gem 
 
@@ -143,6 +146,6 @@ Install the Gem
 	Installing ri documentation for pcaprub-0.12.0
 	1 gem installed
 
-Step 11:
+### Step 11:
 
-Profit $$.
+Profit **$$**.
