@@ -3,10 +3,11 @@ Build ENV
 * Windows 7 Enterprise
 * Intel i7 
 * 3.03 GB RAM
-* 32-bit OS
+* 32-bit/64-bit OS
 
 
 ### Step 1:
+
 
 Created dir c:\dev\utils\
 
@@ -88,6 +89,17 @@ http://cdn.rubyinstaller.org/archives/devkits/DevKit-mingw64-32-4.7.2-20130224-1
 Run file && Extract to:
 
 	c:\dev\kit\
+
+Note: The other Dev kits
+
+For use with Ruby 1.8.7 and 1.9.3:
+[[DevKit-tdm-32-4.5.2-20111229-1559-sfx.exe | http://dl.bintray.com/oneclick/rubyinstaller/DevKit-tdm-32-4.5.2-20111229-1559-sfx.exe]]
+
+For use with Ruby 2.0 and 2.1 (32bits version only):
+[[DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe | http://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe ]]
+
+For use with Ruby 2.0 and 2.1 (x64 - 64bits only)
+[[DevKit-mingw64-64-4.7.2-20130224-1432-sfx.exe |  http://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-64-4.7.2-20130224-1432-sfx.exe ]]
 
 ### Step 7:
 
